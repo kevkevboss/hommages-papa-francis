@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hommage à Monsieur Mbeuc Tchontcha Francis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap');
+        :root { --gold: #c5a059; --silk: #f8f9fa; --dark: #1a1a1a; }
+        body { font-family: 'Montserrat', sans-serif; background: var(--silk); color: var(--dark); overflow-x: hidden; }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+        
+        /* PHOTO DE COUVERTURE (Lien 1) */
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://i.ibb.co/W4J8MzFw/cd709e2211cf45e093f4eebca2033818.png');
+            background-size: cover; background-position: center; background-attachment: fixed;
+        }
+        .glass { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(10px); border: 1px solid rgba(197, 160, 89, 0.2); }
+        .photo-card { border: 8px solid white; box-shadow: 0 15px 35px rgba(0,0,0,0.1); transition: 0.3s; height: 100%; width: 100%; object-fit: cover; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="fixed w-full z-50 glass py-4 px-6 flex justify-between items-center">
+        <span class="text-gold font-bold tracking-widest text-[10px] md:text-sm serif uppercase">M. Mbeuc Tchontcha Francis</span>
+        <div class="hidden md:flex space-x-6 text-[10px] font-bold uppercase tracking-widest">
+            <a href="#bio" class="hover:text-gold transition">Biographie</a>
+            <a href="#programme" class="hover:text-gold transition">Obsèques</a>
+            <a href="#galerie" class="hover:text-gold transition">Galerie</a>
+            <a href="#livre" class="bg-gold text-white px-4 py-2 rounded">Témoigner</a>
+        </div>
+    </nav>
+
+    <!-- ACCUEIL -->
+    <header class="h-screen hero-bg flex items-center justify-center text-center text-white px-4">
+        <div data-aos="fade-up" data-aos-duration="1500">
+            <p class="uppercase tracking-[0.6em] text-[10px] mb-6 opacity-80 font-bold">En mémoire de notre regretté</p>
+            <h1 class="text-4xl md:text-7xl font-bold mb-8">Francis Mbeuc Tchontcha</h1>
+            <div class="w-20 h-1 bg-gold mx-auto mb-8"></div>
+            <p class="serif italic text-xl md:text-2xl opacity-95 max-w-2xl mx-auto leading-relaxed px-4">
+                « Ma lumière et mon salut, c’est le Seigneur ! » <br>
+                <span class="text-xs not-italic font-bold tracking-[0.3em] uppercase mt-6 block text-gold">19XX — 8 Avril 2026</span>
+            </p>
+        </div>
+    </header>
+
+    <!-- BIOGRAPHIE -->
+    <section id="bio" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div class="photo-card" data-aos="fade-right">
+                <!-- PHOTO BIO (Lien 2) -->
+                <img src="https://i.ibb.co/gML0Zxw2/Whats-App-Image-2026-04-19-at-17-31-06.jpg" alt="Portrait Francis" class="w-full h-full object-cover">
+            </div>
+            <div data-aos="fade-left">
+                <h2 class="text-4xl font-bold mb-8 text-gray-800">Une Vie de Service</h2>
+                <div class="space-y-6 text-gray-600 leading-relaxed text-sm md:text-base">
+                    <p>Né à <strong>Bandja</strong>, fils de feu Tchontcha Léon et de Jacqueline Kouedjeu.</p>
+                    <p>Ancien élève du Collège Saint Paul de Bafang et du CIFAN de Ngaoundéré, il a servi l'État à la <strong>Mairie de Bandja</strong> (Chef de Service d’Hygiène).</p>
+                    <p>Membre actif de la Croix Rouge et de l'A.R.A.Ba, il était un pilier de l'Église Protestante.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIE (Toutes vos autres photos) -->
+    <section id="galerie" class="py-24 px-6 bg-gray-100">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-center text-4xl font-bold mb-16 serif">Moments Précieux</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- PHOTO 3 -->
+                <div class="photo-card overflow-hidden h-80"><img src="https://i.ibb.co/GfhRzCpJ/Whats-App-Image-2026-04-19-at-17-33-26.jpg" class="w-full h-full object-cover"></div>
+                <!-- PHOTO 4 -->
+                <div class="photo-card overflow-hidden h-80"><img src="https://i.ibb.co/F4mvPWjX/Whats-App-Image-2026-04-19-at-17-29-19.jpg" class="w-full h-full object-cover"></div>
+                <!-- PHOTO 5 -->
+                <div class="photo-card overflow-hidden h-80"><img src="https://i.ibb.co/hRfqdHh9/Whats-App-Image-2026-04-19-at-17-30-26-1.jpg" class="w-full h-full object-cover"></div>
+                <!-- PHOTO 6 -->
+                <div class="photo-card overflow-hidden h-80"><img src="https://i.ibb.co/fY2R3RWJ/Whats-App-Image-2026-04-19-at-17-30-26.jpg" class="w-full h-full object-cover"></div>
+                <!-- PHOTO 7 -->
+                <div class="photo-card overflow-hidden h-80"><img src="https://i.ibb.co/mVq73gnW/Whats-App-Image-2026-04-19-at-18-35-41.jpg" class="w-full h-full object-cover"></div>
+                <!-- PHOTO 8 -->
+                <div class="photo-card overflow-hidden h-80"><img src="https://i.ibb.co/gMmTqQpP/Whats-App-Image-2026-04-19-at-18-35-42.jpg" class="w-full h-full object-cover"></div>
+            </div>
+            <!-- PHOTO 9 (En large en bas) -->
+            <div class="mt-6 photo-card overflow-hidden h-96">
+                <img src="https://i.ibb.co/P7MdN44/Whats-App-Image-2026-04-19-at-18-49-24.jpg" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVRE D'OR -->
+    <section id="livre" class="py-24 px-6 max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl font-bold mb-12 serif">Livre d'Or</h2>
+        <div class="glass p-8 rounded-lg shadow-2xl text-left border-t-4 border-gold">
+            <form id="tributeForm" class="space-y-4">
+                <input type="text" id="name" placeholder="Votre Nom" class="w-full p-4 rounded bg-white border border-gray-100 outline-none focus:ring-2 focus:ring-gold/50" required>
+                <textarea id="msg" placeholder="Votre message ou souvenir..." class="w-full p-4 rounded bg-white h-32 border border-gray-100 outline-none focus:ring-2 focus:ring-gold/50" required></textarea>
+                <button type="submit" class="w-full bg-gold text-white py-4 font-bold uppercase tracking-widest hover:bg-black transition">Publier le message</button>
+            </form>
+        </div>
+        <div id="messages" class="mt-12 space-y-6">
+            <!-- Les messages s'afficheront ici -->
+        </div>
+    </section>
+
+    <footer class="py-12 bg-gray-900 text-white text-center">
+        <p class="serif italic text-lg opacity-80">« Ma lumière et mon salut, c’est le Seigneur ! »</p>
+        <p class="text-[9px] mt-4 opacity-40 uppercase tracking-[0.3em]">Mbeuc Tchontcha Francis (19XX - 2026)</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+        const form = document.getElementById('tributeForm');
+        const list = document.getElementById('messages');
+
+        form.onsubmit = (e) => {
+            e.preventDefault();
+            const n = document.getElementById('name').value;
+            const m = document.getElementById('msg').value;
+            const div = document.createElement('div');
+            div.className = "bg-white p-6 rounded shadow-md border-l-4 border-gold text-left italic";
+            div.innerHTML = `"${m}" <span class="block mt-4 not-italic font-bold text-[10px] text-gray-400 uppercase tracking-widest">— ${n}</span>`;
+            list.prepend(div);
+            form.reset();
+            alert("Merci pour votre témoignage.");
+        };
+    </script>
+</body>
+</html>
